@@ -1,0 +1,36 @@
+:root {
+  --primary-color-viridian-green: #2f463d;
+  --primary-color-egg-toast: #f5bd41;
+
+  --secondary-color-dark-salmon: #c86a4b;
+  --secondary-color-apricot: #ffe0bd;
+
+  --highlight-color-lily-white: #f8f4eb;
+  --highlight-color-carbon: #202724;
+
+  --maui-mist: #fbf8ef;
+  --steel-grey: #46504b;
+  --patina: #789184;
+  --opal: #d2ded5;
+
+  --white: #fff;
+  --black: #000;
+
+  --error: #b3261e;
+  --error-light: #f3aca4;
+  --warning: #e2a900;
+
+  --palladium: #a9aaa4;
+  --silver: #ded9cb;
+
+  --backgrouond-light: #f3eee2;
+  --viridian-green-opacity: rgb(47, 70, 61, 0.86);
+  --dark-green-opacity: rgba(25, 36, 32, 0.64);
+  --darker-green-opacity: rgba(25, 36, 32, 0.88);
+  --patina-opacity: rgb(120, 145, 132, 0.35);
+  --white-opacity: rgba(255, 252, 245, 0.93);
+  --warm-paper: #fffaf0;
+  --terracotta: #a94f37;
+  --ink: #202724;
+  --soft-shadow: 0 18px 45px rgba(32, 39, 36, 0.14);
+}

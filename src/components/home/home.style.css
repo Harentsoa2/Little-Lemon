@@ -1,0 +1,54 @@
+.specials-section-container {
+  padding: 34px 0 76px;
+  width: 100%;
+  background-color: var(--backgrouond-light);
+}
+
+.specials-heading,
+.specials-container {
+  width: 1060px;
+  margin: 0 auto;
+  color: var(--ink);
+}
+
+.specials-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  vertical-align: center;
+  padding: 40px 0;
+}
+
+#specials-title {
+  font-family: "Markazi Text", serif;
+  font-optical-sizing: auto;
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--primary-color-viridian-green);
+}
+
+@media (max-width: 1000px) {
+  .specials-heading,
+  .specials-container {
+    width: 720px;
+  }
+}
+
+@media (max-width: 740px) {
+  .specials-heading {
+    width: calc(100% - 48px);
+    gap: 20px;
+    padding: 34px 0;
+  }
+
+  .specials-container {
+    width: min(380px, calc(100% - 40px));
+  }
+}
+
+.why-us-overview-container {
+  width: 100%;
+  background-color: var(--warm-paper);
+}

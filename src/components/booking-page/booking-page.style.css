@@ -1,0 +1,57 @@
+.booking-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--warm-paper);
+}
+
+.bg-lemon-rpl {
+  padding: 56px 0;
+  width: 100%;
+  background-image: url("../../assets/images/backgrounds/_2458f0ea-a7cf-4798-b609-b5b467cf9930.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center bottom;
+  text-align: center;
+  position: relative;
+}
+
+.bg-lemon-rpl::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(25, 36, 32, 0.88), rgba(169, 79, 55, 0.42));
+}
+
+.bg-lemon-rpl h2 {
+  position: relative;
+  padding: 10px 0;
+  margin: 22px auto;
+  width: 100%;
+  color: var(--white);
+  font-family: "Markazi Text", serif;
+  font-optical-sizing: auto;
+  font-size: 3.4rem;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.restaurant-image-container {
+  width: 100%;
+  background-image: url("../../assets/images/restaurant.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 860px) {
+  .bg-lemon-rpl h2 {
+    padding: 10px 24px;
+    font-size: 2.6rem;
+  }
+
+  .restaurant-image-container {
+    background-attachment: scroll;
+  }
+}

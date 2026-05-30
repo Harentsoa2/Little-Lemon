@@ -1,0 +1,70 @@
+button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 8px;
+  font-family: "Karla", sans-serif;
+  font-style: normal;
+  font-size: 1.1rem;
+  letter-spacing: 0;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button > * {
+  margin: auto 5px;
+  vertical-align: middle;
+}
+
+.main-button {
+  padding: 11px 24px;
+  background-color: var(--primary-color-viridian-green);
+  border: 1px solid var(--primary-color-viridian-green);
+  color: var(--white);
+  box-shadow: 0 10px 22px rgba(47, 70, 61, 0.16);
+}
+
+.main-button:hover {
+  background-color: var(--warm-paper);
+  color: var(--primary-color-viridian-green);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 24px rgba(47, 70, 61, 0.18);
+}
+
+.booking-form-btn {
+  font-weight: 500;
+}
+
+.rpl-disabled-btn {
+  cursor: not-allowed;
+  opacity: 0.55;
+  box-shadow: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.aboutus-booking-btn {
+  margin-top: 30px;
+  padding: 11px 28px;
+  max-width: 300px;
+  background-color: unset;
+  border: 1px solid var(--white);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.aboutus-booking-btn:hover {
+  background-color: var(--white);
+  color: var(--black);
+}

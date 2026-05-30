@@ -1,0 +1,104 @@
+.dish-card-box {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-color: var(--warm-paper);
+  border: 1px solid rgba(47, 70, 61, 0.14);
+  box-shadow: var(--soft-shadow);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dish-card-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 48px rgba(32, 39, 36, 0.18);
+}
+
+.dish-image {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.dish-card-info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.dish-info-card-box {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 20px;
+}
+
+.row-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 10px 0 20px;
+  border-bottom: 1px solid rgba(47, 70, 61, 0.14);
+}
+
+.dish-title {
+  font-family: "Karla", sans-serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary-color-viridian-green);
+}
+
+.order-link-box {
+  display: flex;
+  flex-direction: row;
+  vertical-align: bottom;
+  margin: 0 20px;
+  padding: 10px 0 20px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.order-link-box img {
+  margin-left: 20px;
+  height: 22px;
+  width: auto;
+}
+
+.dish-price {
+  font-weight: 600;
+  color: var(--terracotta);
+}
+
+.dish-description {
+  width: 100%;
+  text-align: justify;
+  font-family: "Karla", sans-serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--steel-grey);
+  line-height: 1.45;
+}
+
+.order-link {
+  font-family: "Karla", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--terracotta);
+}
+
+.order-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,16 @@
+.sc-bxivhb {
+  width: 300px;
+}
+
+.icon-scroll-left-rpl,
+.icon-scroll-right-rpl {
+  color: var(--terracotta);
+  font-size: 35px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icon-scroll-left-rpl:hover,
+.icon-scroll-right-rpl:hover {
+  color: var(--primary-color-viridian-green);
+}
